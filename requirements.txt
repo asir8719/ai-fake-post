@@ -1,0 +1,16 @@
+requests
+python-dotenv
+Flask
+Flask-Cors
+numpy
+pandas
+scikit-learn
+nltk
+regex
+joblib
+pickle-mixin
+google-generativeai
+requests
+python-dotenv
+Jinja2
+gunicorn
